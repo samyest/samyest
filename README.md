@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Samir — Engenheiro da Computação, focado em fullstack" width="100%" />
+<img src="assets/banner-v2.svg" alt="Samir — Engenheiro da Computação, focado em fullstack" width="100%" />
 
 <br />
 
@@ -55,4 +55,4 @@ Engenheiro da Computação focado em fullstack, em Canoas, RS.
 <br />
 <br />
 
-<img src="assets/footer.svg" alt="Obrigado por passar por aqui." width="100%" />
+<img src="assets/footer-v2.svg" alt="Obrigado por passar por aqui." width="100%" />
