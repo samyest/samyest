@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Samir — desenvolvedor web e estudante de Engenharia da Computação" width="100%" />
+<img src="assets/banner.svg" alt="Samir — Engenheiro da Computação, focado em fullstack" width="100%" />
 
 <br />
 
@@ -6,7 +6,7 @@
 
 Desenvolvo aplicações web do zero, com HTML, CSS e JavaScript puros e Supabase no back-end. Gosto de interfaces calmas, claras e bem acabadas.
 
-Estudante de Engenharia da Computação na Uniritter, em Canoas, RS.
+Engenheiro da Computação focado em fullstack, em Canoas, RS.
 
 <br />
 
