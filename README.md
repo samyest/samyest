@@ -8,8 +8,6 @@
 
 <img src="https://img.shields.io/badge/RS%20%C2%B7%20Brasil-0D1117?style=flat-square&logo=googlemaps&logoColor=8B5CF6&labelColor=0D1117&color=21262D" />
 <img src="https://img.shields.io/badge/Uniritter-Eng.%20da%20Computa%C3%A7%C3%A3o-0D1117?style=flat-square&logo=educative&logoColor=8B5CF6&labelColor=0D1117&color=21262D" />
-<img src="https://img.shields.io/badge/CS2-Capit%C3%A3o-0D1117?style=flat-square&logo=counterstrike&logoColor=8B5CF6&labelColor=0D1117&color=21262D" />
-
 </div>
 
 <br />
