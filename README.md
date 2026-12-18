@@ -5,25 +5,28 @@
 
 <br />
 
-## Sobre
+## About
 
-Desenvolvo aplicações web do zero, com HTML, CSS e JavaScript puros e Supabase no back-end. Gosto de interfaces calmas, claras e bem acabadas.
+I'm a Computer Engineer and fullstack developer from Brazil. I like building web products from the ground up, and I care about the details that make an interface feel calm, clear and finished.
 
-Engenheiro da Computação focado em fullstack, em Canoas, RS.
+- **Now:** developer at ContMax Contabilidade, building internal tools and automations.
+- **Before:** operations analyst at a tech agency, handling client delivery and integrations. It taught me to ship for real people and real deadlines.
+- **Side project:** [samyest.mind](https://samyestmind.vercel.app), a task manager with shared projects, real-time collaboration, and Kanban, calendar and table views. Built with vanilla JavaScript and Supabase.
+- **Off the keyboard:** the gym.
 
 <br />
 
 ## Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,git,github,vercel,supabase&theme=dark">
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vercel,supabase&theme=light" alt="Stack">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Stack: HTML, CSS, JavaScript, Node.js, Supabase, PostgreSQL, Git, GitHub, Vercel">
 </picture>
 
 <br />
 <br />
 
-## Projetos
+## Projects
 
 <table>
   <tr>
@@ -48,7 +51,7 @@ Engenheiro da Computação focado em fullstack, em Canoas, RS.
 
 <br />
 
-## Atividade
+## Activity
 
 <p align="center">
   <picture>
@@ -63,7 +66,7 @@ Engenheiro da Computação focado em fullstack, em Canoas, RS.
 
 <br />
 
-## Contato
+## Contact
 
 <a href="https://www.linkedin.com/in/samir-ahmadpour-379464254/">
   <img src="https://img.shields.io/badge/LinkedIn-5B7A94?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
