@@ -9,7 +9,7 @@
 
 I'm a Computer Engineer and fullstack developer from Brazil. I like building web products from the ground up, and I care about the details that make an interface feel calm, clear and finished.
 
-- **Now:** developer at ContMax Contabilidade, building internal tools and automations.
+- **Now:** full-stack developer at ContMax Contabilidade, working on the firm's internal portal, its client portal, and the integrations and AI-assisted workflows behind them.
 - **Before:** operations analyst at a tech agency, handling client delivery and integrations. It taught me to ship for real people and real deadlines.
 - **Side project:** [samyest.mind](https://samyestmind.vercel.app), a task manager with shared projects, real-time collaboration, and Kanban, calendar and table views. Built with vanilla JavaScript and Supabase.
 - **Off the keyboard:** the gym.
