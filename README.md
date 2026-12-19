@@ -26,12 +26,14 @@ Sou desenvolvedor full-stack e estudo Engenharia da Computação na UniRitter. G
 
 ## Projetos
 
-| Projeto | O que é | Stack |
-| --- | --- | --- |
-| **[samyest.mind](https://samyestmind.vercel.app)**<br><sub>[código](https://github.com/samyest/samyestmind)</sub> | Gestor de tarefas colaborativo em tempo real, com Kanban, calendário e projetos compartilhados com controle de permissões. Feito do zero. | JavaScript, Supabase |
-| **[Ascent Hub](https://ascent-cs2-hub.vercel.app)**<br><sub>[código](https://github.com/samyest/ascent-cs2-hub)</sub> | Organiza táticas, agenda e histórico de partidas de um time de CS2. | React, Supabase |
-| **Lista de presentes para e-commerce**<br><sub>código privado</sub> | Em produção numa loja real, integrada à Nuvemshop e ao Bling com OAuth e webhooks. | Cloudflare Workers |
-| **Retorno automatizado com IA**<br><sub>código privado</sub> | Gera respostas de suporte com a OpenAI. A equipe revisa e aprova cada mensagem antes do envio. | React, TypeScript, Supabase Edge Functions |
+<p>
+  <a href="https://samyestmind.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-samyest-mind-dark.svg"><img src="assets/project-samyest-mind-light.svg" alt="samyest.mind: gestor de tarefas colaborativo em tempo real, com Kanban, calendário e projetos compartilhados com controle de permissões. JavaScript, Supabase e WebRTC." width="49%"></picture></a>
+  <a href="https://ascent-cs2-hub.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ascent-hub-dark.svg"><img src="assets/project-ascent-hub-light.svg" alt="Ascent Hub: organiza táticas, agenda e histórico de partidas de um time de CS2. React e Supabase." width="49%"></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-lista-presentes-dark.svg"><img src="assets/project-lista-presentes-light.svg" alt="Lista de presentes para e-commerce: em produção numa loja real, integrada à Nuvemshop e ao Bling com OAuth e webhooks. Cloudflare Workers. Código privado." width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-retorno-ia-dark.svg"><img src="assets/project-retorno-ia-light.svg" alt="Retorno automatizado com IA: gera respostas de suporte com a OpenAI, e a equipe revisa e aprova cada mensagem antes do envio. React, TypeScript e Supabase Edge Functions. Código privado." width="49%"></picture>
+</p>
+
+<sub>Código aberto: <a href="https://github.com/samyest/samyestmind">samyest.mind</a> e <a href="https://github.com/samyest/ascent-cs2-hub">Ascent Hub</a>.</sub>
 
 <br />
 
